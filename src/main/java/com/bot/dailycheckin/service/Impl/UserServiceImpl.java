@@ -14,6 +14,6 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public User Login(User user) {
-        return userMapper.getByUsernameAndPassword(user.getUsername(), user.getPassword());
+        return userMapper.getByUsernameAndPassword(user.getUsername(), user.getPassword());//需要修改，这样写貌似只能传递回username和password
     }
 }

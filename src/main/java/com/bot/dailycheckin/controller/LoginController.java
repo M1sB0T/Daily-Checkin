@@ -16,9 +16,11 @@ public class LoginController {
     @Autowired
     private UserService userService;
 
+    //登录功能
     @PostMapping("/login")
     public Result login(@RequestBody User user) {
         User u =userService.Login(user);
         return u!=null?Result.success(user):Result.error("wrong password or username");
     }
+
 }

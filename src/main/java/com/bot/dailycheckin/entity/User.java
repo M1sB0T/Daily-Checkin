@@ -12,6 +12,15 @@ public class User {
     private String username;
     private String password;
     private String nickname;
+    private int number;
+
+    public int getNumber() {
+        return number;
+    }
+
+    public void setNumber(int number) {
+        this.number = number;
+    }
 
     public int getId() {
         return id;
